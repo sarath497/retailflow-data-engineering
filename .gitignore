@@ -1,0 +1,58 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local datasets
+/data/
+*.parquet
+
+# Logs
+logs/
+*.log
+
+# VS Code local configuration
+.vscode/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+
+# Airflow
+airflow/airflow.db
+airflow/airflow.cfg
+airflow/logs/
+
+# dbt
+target/
+dbt_packages/
+profiles.yml
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+
+# Credentials
+*.pem
+*.key
+*.p8
+credentials.json
+service-account.json
+.aws/
+
+# Operating system files
+.DS_Store
+Thumbs.db
